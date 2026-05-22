@@ -1,9 +1,3 @@
-
-
-https://github.com/user-attachments/assets/da3da0d6-2dcb-4b0e-a5f4-98a93d559653
-
-
-
 # 📡 AI News Digest — Multi-Agent News Pipeline
 
 AI News Digest is an intelligent news briefing system powered by a multi-agent AI pipeline. It automatically collects real-time news from RSS feeds (BBC, Reuters) and NewsAPI across three domains — Technology, Finance, and Sports — then routes each domain through a specialized AI agent that filters, deduplicates, and summarizes the articles. A final Summary Agent merges all outputs, ranks the top stories by global impact, and delivers a clean daily briefing through a modern web dashboard.
@@ -59,3 +53,11 @@ AI News Digest is an intelligent news briefing system powered by a multi-agent A
 > The final AI-generated briefing rendered as cards — Top Headlines, Tech, Finance, and Sports — each summarized by a specialized agent.
 
 ![Live Digest](Assets/Screenshot%202026-05-22%20191154.png)
+
+---
+
+## Demo
+
+> A full walkthrough of the app — triggering the multi-agent pipeline, watching the skeleton loader, and seeing the final AI-generated digest rendered live across all four sections.
+
+https://github.com/user-attachments/assets/da3da0d6-2dcb-4b0e-a5f4-98a93d559653
